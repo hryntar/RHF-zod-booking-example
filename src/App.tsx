@@ -1,9 +1,11 @@
+import { BookingForm } from '@/components/booking/booking-form';
+
 export function App() {
   return (
-    <div className="flex items-center justify-center min-h-screen">
-      <div className="font-medium">Hello World</div>
+    <div className="min-h-screen bg-background py-8 px-4">
+      <BookingForm />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
